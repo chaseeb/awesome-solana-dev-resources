@@ -109,6 +109,7 @@ Table of Contents
 
 ## Tooling
 
+* [Solana Feed Check](https://github.com/deepdivepoint-jpg/solana-feed-check) - Compare feed captures, diagnose RPC errors and check Yellowstone replay limits with Python and MCP.
 * [Dev Tooling List](https://github.com/solana-developers/solana-tools) - list of current development tools for Solana
 
 ## Ecosystem Docs and SDKs
